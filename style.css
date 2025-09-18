@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f2f5;
+    transition: background-color 0.5s ease; /* Smooth transition */
+}
+
+.container {
+    text-align: center;
+    background-color: white;
+    padding: 40px 50px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #333;
+}
+
+#color-hex {
+    font-weight: bold;
+    font-family: monospace;
+    font-size: 1.2em;
+}
+
+.color-palette {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 15px; /* Adds space between the color swatches */
+}
+
+.color-swatch {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%; /* Makes the swatches circular */
+    cursor: pointer;
+    border: 2px solid #eee;
+    transition: transform 0.2s;
+}
+
+.color-swatch:hover {
+    transform: scale(1.1); /* Slightly enlarges the swatch on hover */
+}
